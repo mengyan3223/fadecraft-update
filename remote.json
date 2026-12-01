@@ -1,25 +1,25 @@
 {
   "notice": {
-    "id": "232a",
-    "title": "息屏幻术 2.3.2 已上线",
-    "body": "新增：熄屏瞬间按需截屏（不后台常驻抓帧）\n新增：远程公告与更新弹窗\n新增：全新液态玻璃图标\n新增：签名 / 资源 / 调试器校验，二改包会直接报错停止工作",
+    "id": "200",
+    "title": "息屏幻术 2.0 正式版已上线",
+    "body": "正式版从 2.0 开始计版本\n原创：酷安 L7513（仅熄屏动画效果）\nUI 设计与二改：梦魇\n关于页可直接点进酷安主页\n二改包会被签名 / 资源校验拦下并停止工作",
     "button": "去看看",
     "url": "https://github.com/mengyan3223/fadecraft-update",
     "notify": true
   },
   "update": {
-    "id": "u232",
-    "version": "2.3.2",
-    "title": "发现新版本 2.3.2",
-    "body": "按需截屏更省电、远程公告、全新图标、防二改校验。\n下载后直接覆盖安装即可，配置会保留。",
+    "id": "u200",
+    "version": "2.0",
+    "title": "发现新版本 2.0",
+    "body": "正式版版本号从 2.0 起。\n下载后直接覆盖安装即可，配置会保留。",
     "button": "去下载",
     "url": "https://pan.xunlei.com/s/VOmtlxWHvO7i7mqFc-L4MVt3A1?pwd=6cnv&path=%2F%E6%A2%A6%E9%AD%87%E5%90%88%E9%9B%86%E8%B5%84%E6%BA%90%2F%E6%81%AF%E5%B1%8F%E7%89%B9%E6%95%88",
     "notify": false
   },
   "notify": {
-    "id": "n232a",
-    "title": "息屏幻术 2.3.2",
-    "body": "新版已发布：熄屏按需截屏 + 远程公告 + 防二改",
+    "id": "n200",
+    "title": "息屏幻术 2.0",
+    "body": "正式版 2.0 已发布：关于页新增酷安原创署名",
     "url": "https://github.com/mengyan3223/fadecraft-update"
   }
 }
