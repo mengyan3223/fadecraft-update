@@ -10,16 +10,16 @@
   "update": {
     "id": "u200",
     "version": "2.0",
-    "title": "发现新版本 2.0",
-    "body": "正式版版本号从 2.0 起。\n下载后直接覆盖安装即可，配置会保留。",
+    "title": "发现新版本 2.0 正式版",
+    "body": "2.0 为正式版，熄屏转场收尾已修掉闪一下，动画结束直入 AOD。\n下载后直接覆盖安装即可，配置会保留。",
     "button": "去下载",
-    "url": "https://pan.xunlei.com/s/VOmtlxWHvO7i7mqFc-L4MVt3A1?pwd=6cnv&path=%2F%E6%A2%A6%E9%AD%87%E5%90%88%E9%9B%86%E8%B5%84%E6%BA%90%2F%E6%81%AF%E5%B1%8F%E7%89%B9%E6%95%88",
+    "url": "https://pan.xunlei.com/s/VOmtlxWHvO7i7mqFc-L4MVt3A1?pwd=6cnv",
     "notify": false
   },
   "notify": {
     "id": "n200",
-    "title": "息屏幻术 2.0",
-    "body": "正式版 2.0 已发布：关于页新增酷安原创署名",
+    "title": "息屏幻术 2.0 正式版",
+    "body": "2.0 正式版已发布：转场无闪 + 关于页酷安署名",
     "url": "https://github.com/mengyan3223/fadecraft-update"
   }
 }
